@@ -21,3 +21,8 @@ Kho lưu trữ 2 tập video dọc (`1080×1920`, `30 fps`, `H.264 / AAC 48kHz s
 - **Kịch bản JSON:** [`ep02-iron-man-doom/script.json`](./ep02-iron-man-doom/script.json)
 
 ![Iron Man Thumbnail](./ep02-iron-man-doom/thumbnail.png)
+
+---
+
+## Kế hoạch nâng cấp
+- Xem chi tiết lộ trình tối ưu cho Apple M2 (16 GB RAM), nâng giữ chân người xem Facebook Reels và tự động hóa dây chuyền tại [`UPGRADE_PLAN.md`](./UPGRADE_PLAN.md).
