@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marvel Cinematic Vector Showcase — Infinite Lore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #060b16;
+      --bg-mid: #0e1a33;
+      --card: rgba(11, 20, 40, 0.88);
+      --border: rgba(245, 197, 66, 0.28);
+      --gold: #f5c542;
+      --gold-soft: #fde08d;
+      --red: #dc2626;
+      --red-hover: #ef4444;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --cyan: #38bdf8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #16294f 0%, var(--bg-deep) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+      padding: 40px 20px 80px;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: rgba(245, 197, 66, 0.12);
+      border: 1.5px solid var(--gold);
+      color: var(--gold-soft);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4.6vw, 48px);
+      font-weight: 900;
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      margin-bottom: 14px;
+      background: linear-gradient(135deg, #ffffff 30%, var(--gold-soft) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto 24px;
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--red);
+      color: #fff;
+      border: 1.5px solid rgba(253, 224, 141, 0.7);
+      box-shadow: 0 8px 24px rgba(220, 38, 38, 0.36);
+    }
+
+    .btn-primary:hover { background: var(--red-hover); }
+
+    .btn-gold {
+      background: rgba(245, 197, 66, 0.14);
+      color: var(--gold-soft);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-gold:hover { background: rgba(245, 197, 66, 0.24); }
+
+    .btn-ghost {
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .btn-ghost:hover { background: rgba(148, 163, 184, 0.2); }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(8px);
+    }
+
+    /* Soundtrack */
+    .ost-card {
+      margin-bottom: 40px;
+      background: linear-gradient(135deg, rgba(16, 28, 56, 0.92), rgba(28, 14, 24, 0.88));
+    }
+
+    .ost-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .ost-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--gold-soft);
+    }
+
+    .ost-meta {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    audio {
+      width: 100%;
+      margin: 12px 0 18px;
+      border-radius: 999px;
+      height: 44px;
+    }
+
+    .cues {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .cue {
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(5, 11, 22, 0.6);
+      border: 1px solid rgba(245, 197, 66, 0.2);
+    }
+
+    .cue strong {
+      display: block;
+      color: var(--gold);
+      font-size: 13px;
+      margin-bottom: 2px;
+    }
+
+    .cue span {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    /* Episodes Grid */
+    .section-title {
+      font-size: 20px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 28px;
+      margin-bottom: 44px;
+    }
+
+    .ep-card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .video-wrap {
+      width: 100%;
+      max-width: 340px;
+      margin: 0 auto;
+      aspect-ratio: 9 / 16;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 2px solid rgba(245, 197, 66, 0.35);
+      background: #020617;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+
+    .video-wrap video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ep-head h3 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .spec-pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .caption-box {
+      background: rgba(5, 11, 22, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: #e2e8f0;
+    }
+
+    .ep-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
+    }
+
+    /* Roadmap */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 14px;
+    }
+
+    .phase {
+      background: rgba(5, 11, 22, 0.65);
+      border: 1px solid rgba(245, 197, 66, 0.22);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .phase h4 {
+      color: var(--gold-soft);
+      font-size: 15px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .phase ul {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 13.5px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 48px;
+    }
+
+    footer a { color: var(--gold-soft); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge">Infinite Lore • Release v1.0.0</div>
+      <h1>Marvel Cinematic Vector Showcase</h1>
+      <p>
+        Bộ sản phẩm video dọc 9:16 dựng tự động bằng <strong>Remotion Video-as-Code</strong>, giọng đọc tiếng Việt clone cục bộ (<code>VieNeu-TTS v3 Nano</code>) và nhạc nền giao hưởng độc bản trên <strong>Apple M2</strong> — sắc nét, không lỗi dấu và sạch nhãn nội dung AI.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/duongquochoang56789/reels-marvel-showcase/releases/tag/v1.0.0" target="_blank" rel="noopener">Mở Release v1.0.0 & Tải trọn bộ</a>
+        <a class="btn btn-gold" href="https://github.com/duongquochoang56789/reels-marvel-showcase/blob/main/UPGRADE_PLAN.md" target="_blank" rel="noopener">Xem Kế Hoạch Nâng Cấp v2</a>
+        <a class="btn btn-ghost" href="https://github.com/duongquochoang56789/reels-marvel-showcase" target="_blank" rel="noopener">Mã nguồn GitHub</a>
+      </div>
+    </header>
+
+    <!-- Original Soundtrack -->
+    <section class="card ost-card">
+      <div class="ost-header">
+        <div>
+          <div class="ost-title">Infinite Lore Theme — Original Soundtrack</div>
+          <div class="ost-meta">D minor • 118 BPM • 01:04 • 48 kHz Stereo • -14 LUFS • Royalty-Free</div>
+        </div>
+        <a class="btn btn-gold" href="./audio/infinite-lore-theme.mp3" download="infinite-lore-theme.mp3">Tải MP3 (320 kbps)</a>
+      </div>
+      <audio controls preload="metadata" src="./audio/infinite-lore-theme.mp3"></audio>
+      <div class="cues">
+        <div class="cue"><strong>0:00 – 0:10 • Hook Tension</strong><span>Drone D2/A2, clock tick &amp; 2 sub-boom impacts</span></div>
+        <div class="cue"><strong>0:10 – 0:32 • Lore Bed</strong><span>String ostinato 16th-note, không gian sạch cho giọng đọc</span></div>
+        <div class="cue"><strong>0:32 – 0:52 • Epic Climax</strong><span>Brass horn motif bùng nổ + trống taiko dồn nhịp</span></div>
+        <div class="cue"><strong>0:52 – 1:04 • Outro CTA</strong><span>Boom kết màn &amp; hợp âm Dm9 tan chậm mượt mà</span></div>
+      </div>
+    </section>
+
+    <!-- Videos -->
+    <div class="section-title">2 Tập Video Mẫu (9:16 • Facebook Reels / TikTok / Shorts)</div>
+    <section class="grid-2">
+      <article class="card ep-card">
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" poster="./ep01-rune-king-thor/thumbnail.png" src="./ep01-rune-king-thor/video.mp4"></video>
+        </div>
+        <div class="ep-head">
+          <h3>Tập 01 — Rune King Thor Tái Xuất</h3>
+          <span class="spec-pill">1080×1920 • 30fps • 53.97s • navy-gold</span>
+        </div>
+        <div class="caption-box" id="cap-ep01">Rune King Thor sẽ tái xuất trong Avengers: Secret Wars để đối đầu God Emperor Doom? #runekingthor #avengersdoomsday #secretwars #marvel #marvellore</div>
+        <div class="ep-actions">
+          <button class="btn btn-gold" onclick="copyCaption('cap-ep01', this)">Copy Caption</button>
+          <a class="btn btn-primary" href="./ep01-rune-king-thor/video.mp4" download="ep01-rune-king-thor.mp4">Tải MP4</a>
+          <a class="btn btn-ghost" href="./ep01-rune-king-thor/script.json" target="_blank" rel="noopener">script.json</a>
+        </div>
+      </article>
+
+      <article class="card ep-card">
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" poster="./ep02-iron-man-doom/thumbnail.png" src="./ep02-iron-man-doom/video.mp4"></video>
+        </div>
+        <div class="ep-head">
+          <h3>Tập 02 — Iron Man Hóa Doctor Doom?</h3>
+          <span class="spec-pill">1080×1920 • 30fps • 59.84s • crimson-obsidian</span>
+        </div>
+        <div class="caption-box" id="cap-ep02">Iron Man hóa Doctor Doom? 3 manh mối cực sốc đằng sau màn tái xuất của Robert Downey Jr. trong Avengers: Doomsday! #ironman #doctordoom #avengersdoomsday #tonystark #marvel #marvellore</div>
+        <div class="ep-actions">
+          <button class="btn btn-gold" onclick="copyCaption('cap-ep02', this)">Copy Caption</button>
+          <a class="btn btn-primary" href="./ep02-iron-man-doom/video.mp4" download="ep02-iron-man-doom.mp4">Tải MP4</a>
+          <a class="btn btn-ghost" href="./ep02-iron-man-doom/script.json" target="_blank" rel="noopener">script.json</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Upgrade Roadmap Summary -->
+    <section class="card">
+      <div class="ost-header" style="margin-bottom: 6px;">
+        <div class="section-title" style="margin-bottom: 0;">Lộ trình nâng cấp v2 (Apple M2 • 16 GB RAM)</div>
+        <a class="btn btn-ghost" href="https://github.com/duongquochoang56789/reels-marvel-showcase/blob/main/UPGRADE_PLAN.md" target="_blank" rel="noopener">Đọc toàn văn →</a>
+      </div>
+      <div class="grid-3">
+        <div class="phase">
+          <h4>P0 — Tăng giữ chân (Retention)</h4>
+          <ul>
+            <li>Phụ đề karaoke sáng từng từ bằng <code>mlx-whisper</code> trên M2</li>
+            <li>Lớp SFX chuyển cảnh (<code>whoosh</code>, <code>impact</code>, <code>spark</code>, <code>ding</code>)</li>
+            <li>Hook chuyển động ngay frame 0</li>
+          </ul>
+        </div>
+        <div class="phase">
+          <h4>P1 — Tối ưu hiệu năng M2</h4>
+          <ul>
+            <li>Đổi capture frame sang <code>jpeg</code> + <code>concurrency=2</code> giảm RAM</li>
+            <li>Bật mã hóa phần cứng <code>h264_videotoolbox</code></li>
+            <li>Mở rộng icon SVG đa ngách &amp; tự dọn cache</li>
+          </ul>
+        </div>
+        <div class="phase">
+          <h4>P2 — Tự động hóa kênh</h4>
+          <ul>
+            <li>Sinh A/B 2 thumbnail &amp; 3 hook mỗi tập</li>
+            <li>Batch render 7 tập/tuần qua đêm</li>
+            <li>Nối bối cảnh từ Obsidian &amp; Muse AI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Marvel Cinematic Vector Showcase: Infinite Lore • Sản xuất bằng <strong>reels-vector-studio</strong> ·
+      <a href="https://github.com/duongquochoang56789/reels-marvel-showcase" target="_blank" rel="noopener">duongquochoang56789/reels-marvel-showcase</a>
+    </footer>
+  </div>
+
+  <script>
+    function copyCaption(id, btn) {
+      const text = document.getElementById(id).textContent.trim();
+      navigator.clipboard.writeText(text).then(() => {
+        const old = btn.textContent;
+        btn.textContent = 'Đã copy ✓';
+        setTimeout(() => { btn.textContent = old; }, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
