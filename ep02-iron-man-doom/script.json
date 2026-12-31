@@ -1,0 +1,139 @@
+{
+  "id": "ep02-iron-man-doom",
+  "title": "Iron Man hóa Doctor Doom? 3 manh mối chấn động MCU",
+  "theme": "crimson-obsidian",
+  "seriesTag": "MARVEL LORE • IRON MAN",
+  "thumbnailTitle": "IRON MAN HÓA DOCTOR DOOM?",
+  "thumbnailEyebrow": "HỒ SƠ MẬT • DOOMSDAY",
+  "thumbnailBadge": "3 MANH MỐI CHẤN ĐỘNG MCU",
+  "voiceSpeed": 1.24,
+  "caption": "Iron Man hóa Doctor Doom? 3 manh mối cực sốc đằng sau màn tái xuất của Robert Downey Jr. trong Avengers: Doomsday!",
+  "hashtags": ["#ironman", "#doctordoom", "#avengersdoomsday", "#tonystark", "#marvel", "#marvellore"],
+  "scenes": [
+    {
+      "id": "scene_open",
+      "chapterTag": "MỞ MÀN • BÍ ẨN IRON MAN",
+      "eyebrow": "HỒ SƠ MẬT • AVENGERS: DOOMSDAY",
+      "title": "IRON MAN HÓA DOCTOR DOOM?",
+      "subtitle": "Sự thật đằng sau màn trở lại của Robert Downey Jr.",
+      "visualType": "hero-rune",
+      "visualData": {
+        "iconType": "ironman",
+        "topLabel": "MANH MỐI NÀO?",
+        "bottomLabel": "TONY STARK • EARTH-616",
+        "subBadge": "ARC REACTOR KHỞI ĐỘNG"
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Robert Downey Jr. trở lại MCU, nhưng lần này lại là **Doctor Doom**!",
+          "ttsText": "Rô-bớt Đao-ni Jun-ni-ơ trở lại MCU, nhưng lần này lại là Đóc-tơ Đum!"
+        },
+        {
+          "id": "b2",
+          "text": "Liệu **Doctor Doom** chỉ là kẻ thù mới, hay thực chất là một **biến thể đen tối của Iron Man**?",
+          "ttsText": "Liệu Đóc-tơ Đum chỉ là kẻ thù mới, hay thực chất là một biến thể đen tối của Ai-ơn Men?"
+        }
+      ]
+    },
+    {
+      "id": "scene_clues",
+      "chapterTag": "HỒ SƠ 01 • 3 MANH MỐI",
+      "eyebrow": "BẰNG CHỨNG TỪ TRUYỆN TRANH",
+      "title": "3 MANH MỐI CHẤN ĐỘNG",
+      "subtitle": "Vì sao Doom mang gương mặt Tony Stark gây ám ảnh tột độ",
+      "visualType": "timeline-nodes",
+      "visualData": {
+        "nodes": [
+          {
+            "number": "#1",
+            "title": "INFAMOUS IRON MAN",
+            "detail": "Trong truyện gốc, Doctor Doom từng khoác chính bộ giáp Iron Man!"
+          },
+          {
+            "number": "#2",
+            "title": "GƯƠNG MẶT TONY STARK",
+            "detail": "Khiến Spider-Man và Avengers chao đảo vì ký ức cũ ùa về."
+          },
+          {
+            "number": "#3",
+            "title": "NGHỊCH LÝ ĐA VŨ TRỤ",
+            "detail": "Một biến thể chọn kiểm soát vũ trụ để cứu những người hắn yêu thương."
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b3",
+          "text": "Manh mối 1: Trong truyện gốc, Doctor Doom từng mặc chính bộ giáp **Infamous Iron Man**!",
+          "ttsText": "Manh mối một: Trong truyện gốc, Đóc-tơ Đum từng mặc chính bộ giáp In-phây-mớt Ai-ơn Men!"
+        },
+        {
+          "id": "b4",
+          "text": "Manh mối 2: Gương mặt **Tony Stark** khiến Spider-Man và Avengers chao đảo vì **ký ức cũ**.",
+          "ttsText": "Manh mối hai: Gương mặt Tô-ni X-tác khiến Spai-đơ Men và A-veng-ơ chao đảo vì ký ức cũ."
+        },
+        {
+          "id": "b5",
+          "text": "Manh mối 3: Hắn là một **biến thể đa vũ trụ** chọn kiểm soát tất cả để không mất đi người thân!",
+          "ttsText": "Manh mối ba: Hắn là một biến thể đa vũ trụ chọn kiểm soát tất cả để không mất đi người thân!"
+        }
+      ]
+    },
+    {
+      "id": "scene_vs",
+      "chapterTag": "ĐỐI ĐẦU • TONY VS DOOM",
+      "eyebrow": "SỰ ĐỐI LẬP TRONG CÙNG GƯƠNG MẶT",
+      "title": "TONY STARK VS VARIANT DOOM",
+      "subtitle": "Hai con đường anh hùng từ cùng một gương mặt",
+      "visualType": "vs-compare",
+      "visualData": {
+        "topTitle": "TONY STARK (EARTH-616)",
+        "topPoints": [
+          "Hy sinh bản thân bằng tiếng búng tay để cứu đa vũ trụ",
+          "Tin vào tự do và trao cơ hội cho thế hệ kế tiếp",
+          "Công nghệ giáp Nano + trí tuệ thiên tài con người"
+        ],
+        "bottomTitle": "VARIANT DOOM (ĐA VŨ TRỤ)",
+        "bottomPoints": [
+          "Tin rằng chỉ có hắn kiểm soát tuyệt đối mới mang lại hòa bình",
+          "Sẵn sàng biến cả thế giới thành lãnh địa để không mất ai",
+          "Kết hợp giáp công nghệ Stark + ma thuật Doctor Strange"
+        ],
+        "vsLabel": "VS"
+      },
+      "beats": [
+        {
+          "id": "b6",
+          "text": "Tony Stark của **Earth-616** chọn **hy sinh bản thân** và tin vào tự do.",
+          "ttsText": "Tô-ni X-tác của Ớt Sáu Một Sáu chọn hy sinh bản thân và tin vào tự do."
+        },
+        {
+          "id": "b7",
+          "text": "Còn Variant Doom lại kết hợp **giáp công nghệ lẫn ma thuật**, tin rằng chỉ có **kiểm soát tuyệt đối** mới cứu được tất cả!",
+          "ttsText": "Còn Va-ri-ăn Đum lại kết hợp giáp công nghệ lẫn ma thuật, tin rằng chỉ có kiểm soát tuyệt đối mới cứu được tất cả!"
+        }
+      ]
+    },
+    {
+      "id": "scene_outro",
+      "chapterTag": "HỒI KẾT • LÁ BÀI ĐỊNH MỆNH",
+      "eyebrow": "AVENGERS: DOOMSDAY",
+      "title": "IRON MAN CÓ TRỞ LẠI?",
+      "subtitle": "Hồ sơ bí ẩn mở ra cuộc chiến mới của Biệt Đội Siêu Anh Hùng",
+      "visualType": "outro-cta",
+      "visualData": {
+        "badgeText": "AVENGERS: DOOMSDAY",
+        "headline": "LIỆU BÓNG TỐI CỦA STARK SẼ KHỞI ĐỘNG SECRET WARS?",
+        "ctaText": "THEO DÕI KÊNH ĐỂ XEM PHẦN TIẾP THEO!"
+      },
+      "beats": [
+        {
+          "id": "b8",
+          "text": "Liệu Doctor Doom có phải là **Iron Man biến chất**? **Theo dõi kênh** để đón phần tiếp theo!",
+          "ttsText": "Liệu Đóc-tơ Đum có phải là Ai-ơn Men biến chất? Theo dõi kênh để đón phần tiếp theo!"
+        }
+      ]
+    }
+  ]
+}

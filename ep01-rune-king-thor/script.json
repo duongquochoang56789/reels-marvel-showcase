@@ -1,0 +1,128 @@
+{
+  "id": "ep01-rune-king-thor",
+  "title": "Rune King Thor tái xuất trong Avengers: Secret Wars",
+  "theme": "navy-gold",
+  "seriesTag": "MARVEL LORE • DOOMSDAY",
+  "thumbnailTitle": "RUNE KING THOR TÁI XUẤT",
+  "thumbnailEyebrow": "AVENGERS: SECRET WARS",
+  "thumbnailBadge": "SỨC MẠNH VƯỢT GOD EMPEROR DOOM",
+  "voiceSpeed": 1.24,
+  "caption": "Rune King Thor sẽ tái xuất trong Avengers: Secret Wars để đối đầu God Emperor Doom?",
+  "hashtags": ["#runekingthor", "#avengersdoomsday", "#secretwars", "#marvel", "#marvellore"],
+  "scenes": [
+    {
+      "id": "scene_open",
+      "chapterTag": "MỞ MÀN • RUNE KING THOR",
+      "eyebrow": "AVENGERS: SECRET WARS",
+      "title": "RUNE KING THOR TÁI XUẤT",
+      "subtitle": "Quyền năng tối thượng đánh bại God Emperor Doom",
+      "visualType": "hero-rune",
+      "visualData": {
+        "iconType": "thor",
+        "topLabel": "BẰNG CÁCH NÀO?",
+        "bottomLabel": "AVENGERS: SECRET WARS",
+        "subBadge": "SỨC MẠNH VƯỢT GIỚI HẠN"
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "text": "Tin đồn chấn động: **Rune King Thor** sẽ tái xuất trong **Secret Wars**!",
+          "ttsText": "Tin đồn chấn động: Run King Tho sẽ tái xuất trong Si-crột Goọc!"
+        },
+        {
+          "id": "b2",
+          "text": "Nhưng câu hỏi đặt ra là: **Bằng cách nào** ông ta đánh bại được **God Emperor Doom**?",
+          "ttsText": "Nhưng câu hỏi đặt ra là: Bằng cách nào ông ta đánh bại được Gót Em-pơ-rơ Đum?"
+        }
+      ]
+    },
+    {
+      "id": "scene_vs",
+      "chapterTag": "NGHỊCH LÝ • NGUYÊN TÁC VS DOOMSDAY",
+      "eyebrow": "AVENGERS: SECRET WARS",
+      "title": "NGUYÊN TÁC COMIC VS DOOMSDAY",
+      "subtitle": "Lâu đài Doom và sự đánh đổi của Thần Sấm",
+      "visualType": "vs-compare",
+      "visualData": {
+        "topTitle": "THEO NGUYÊN TÁC COMIC",
+        "topPoints": [
+          "Thor hy sinh cả hai mắt treo mình trên Yggdrasil",
+          "Thức tỉnh toàn bộ Cổ Ngữ Runes và Odinforce",
+          "Phá vỡ mọi giới hạn không gian - thời gian"
+        ],
+        "bottomTitle": "TRONG AVENGERS: DOOMSDAY",
+        "bottomPoints": [
+          "God Emperor Doom nắm giữ sức mạnh đa vũ trụ",
+          "Lâu đài Doom cô lập hoàn toàn khỏi thực tại",
+          "Thor phải vượt qua chính giới hạn thần linh"
+        ],
+        "vsLabel": "VS"
+      },
+      "beats": [
+        {
+          "id": "b3",
+          "text": "Trong nguyên tác truyện, Thor đã **hy sinh cả đôi mắt** để treo mình trên **cây thế giới Yggdrasil**.",
+          "ttsText": "Trong nguyên tác truyện, Tho đã hy sinh cả đôi mắt để treo mình trên cây thế giới Y-rát-đra-sin."
+        },
+        {
+          "id": "b4",
+          "text": "Nhờ đó, ông thức tỉnh **toàn bộ Cổ Ngữ Runes** cùng sức mạnh **Odinforce** tối thượng.",
+          "ttsText": "Nhờ đó, ông thức tỉnh toàn bộ Cổ Ngữ Ru-nơ cùng sức mạnh Ô-din-phoóc tối thượng."
+        },
+        {
+          "id": "b5",
+          "text": "Còn ở **Doomsday**, **God Emperor Doom** đang nắm giữ **Lâu đài Doom** hoàn toàn tách biệt khỏi thực tại!",
+          "ttsText": "Còn ở Đum-đây, Gót Em-pơ-rơ Đum đang nắm giữ Lâu đài Đum hoàn toàn tách biệt khỏi thực tại!"
+        }
+      ]
+    },
+    {
+      "id": "scene_power",
+      "chapterTag": "HỒI SINH • RUNE KING THOR RA ĐỜI",
+      "eyebrow": "QUYỀN NĂNG TỐI THƯỢNG",
+      "title": "RUNE KING THOR RA ĐỜI",
+      "subtitle": "Odinforce + Cổ Ngữ Runes — Sẵn sàng cho Secret Wars",
+      "visualType": "power-diagram",
+      "visualData": {
+        "inputs": [
+          { "label": "ODINFORCE", "sub": "Sức mạnh tổ tiên Asgard" },
+          { "label": "CỔ NGỮ RUNES", "sub": "Tri thức vũ trụ cổ đại" }
+        ],
+        "resultLabel": "RUNE KING THOR",
+        "resultSub": "Thần lực vượt mọi giới hạn đa vũ trụ, phá vỡ kết giới Lâu đài Doom"
+      },
+      "beats": [
+        {
+          "id": "b6",
+          "text": "Khi **Odinforce** kết hợp cùng **Cổ Ngữ Runes**, Thor đạt đến cảnh giới thần linh vượt mọi giới hạn!",
+          "ttsText": "Khi Ô-din-phoóc kết hợp cùng Cổ Ngữ Ru-nơ, Tho đạt đến cảnh giới thần linh vượt mọi giới hạn!"
+        },
+        {
+          "id": "b7",
+          "text": "Đó chính là chìa khóa phá vỡ **kết giới Lâu đài Doom** trong **Secret Wars**.",
+          "ttsText": "Đó chính là chìa khóa phá vỡ kết giới Lâu đài Đum trong Si-crột Goọc."
+        }
+      ]
+    },
+    {
+      "id": "scene_outro",
+      "chapterTag": "HỒI SINH TỐI THƯỢNG • KẾT LUẬN",
+      "eyebrow": "HỒI SINH TỐI THƯỢNG",
+      "title": "RUNE KING THOR RA ĐỜI",
+      "subtitle": "Odinforce + Cổ Ngữ Runes — Sẵn sàng cho Secret Wars",
+      "visualType": "outro-cta",
+      "visualData": {
+        "badgeText": "AVENGERS: SECRET WARS",
+        "headline": "RUNE KING THOR SẼ ĐỐI ĐẦU GOD EMPEROR DOOM?",
+        "ctaText": "THEO DÕI KÊNH ĐỂ XEM PHẦN TIẾP THEO!"
+      },
+      "beats": [
+        {
+          "id": "b8",
+          "text": "Liệu **Rune King Thor** có thực sự xuất hiện? Hãy **theo dõi kênh** để xem phần tiếp theo!",
+          "ttsText": "Liệu Run King Tho có thực sự xuất hiện? Hãy theo dõi kênh để xem phần tiếp theo!"
+        }
+      ]
+    }
+  ]
+}
